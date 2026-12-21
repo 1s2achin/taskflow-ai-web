@@ -60,3 +60,4 @@ src/
 ├── styles.css                   # Global styles & theme variables
 └── types.ts                     # Shared TypeScript interfaces
 ```
+
